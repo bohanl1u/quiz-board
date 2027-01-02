@@ -1,0 +1,360 @@
+{
+ "board": [
+  {
+   "title": "Lost Without a Map",
+   "clues": [
+    {
+     "text": "It's the largest country in South America, both in area and in population",
+     "answer": "What is Brazil?",
+     "wrong": [
+      "Argentina",
+      "Colombia",
+      "Peru"
+     ]
+    },
+    {
+     "text": "The largest hot desert in the world, it covers most of northern Africa",
+     "answer": "What is the Sahara?",
+     "wrong": [
+      "the Kalahari",
+      "the Gobi",
+      "the Namib"
+     ],
+     "accept": [
+      "Sahara Desert"
+     ]
+    },
+    {
+     "text": "The deepest lake in the world, it's in Siberia and holds about a fifth of all the fresh water on the surface",
+     "answer": "What is Lake Baikal?",
+     "wrong": [
+      "Lake Superior",
+      "Lake Tanganyika",
+      "Lake Victoria"
+     ],
+     "accept": [
+      "Baikal"
+     ]
+    },
+    {
+     "text": "This mountain kingdom is completely surrounded by South Africa",
+     "answer": "What is Lesotho?",
+     "wrong": [
+      "Eswatini",
+      "Botswana",
+      "Malawi"
+     ]
+    },
+    {
+     "text": "Kazakhstan's capital was called Nur-Sultan from 2019 to 2022, and then went back to this name",
+     "answer": "What is Astana?",
+     "wrong": [
+      "Almaty",
+      "Tashkent",
+      "Bishkek"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "For the Win",
+   "clues": [
+    {
+     "text": "In tennis, a score of zero goes by this affectionate name",
+     "answer": "What is love?",
+     "wrong": [
+      "deuce",
+      "advantage",
+      "ace"
+     ]
+    },
+    {
+     "text": "This country beat Argentina 1-0 in extra time to win the 2026 World Cup, its second men's title",
+     "answer": "What is Spain?",
+     "wrong": [
+      "France",
+      "England",
+      "Portugal"
+     ]
+    },
+    {
+     "text": "In December 2026 Jayson Tatum was MVP of the NBA Cup, won for the first time by this team",
+     "answer": "Who are the Boston Celtics?",
+     "wrong": [
+      "the San Antonio Spurs",
+      "the New York Knicks",
+      "the Miami Heat"
+     ],
+     "accept": [
+      "Celtics",
+      "Boston"
+     ]
+    },
+    {
+     "text": "In October 2026 this team beat the Tampa Bay Rays for the first World Series title in its history",
+     "answer": "Who are the Milwaukee Brewers?",
+     "wrong": [
+      "the San Diego Padres",
+      "the Seattle Mariners",
+      "the Colorado Rockies"
+     ],
+     "accept": [
+      "Brewers",
+      "Milwaukee"
+     ]
+    },
+    {
+     "text": "Wide receiver Jeremiah Smith won the 2026 Heisman Trophy playing for this school",
+     "answer": "What is Ohio State?",
+     "wrong": [
+      "Alabama",
+      "Notre Dame",
+      "Texas"
+     ],
+     "accept": [
+      "Ohio State University",
+      "the Buckeyes"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sounds Like a Mix-Up",
+   "clues": [
+    {
+     "text": "You bake bread with it, and it sounds just like something that blooms in a garden",
+     "answer": "What is flour?",
+     "wrong": [
+      "yeast",
+      "butter",
+      "dough"
+     ]
+    },
+    {
+     "text": "Mix up the letters of \"listen\" to get this word for making no noise at all",
+     "answer": "What is silent?",
+     "wrong": [
+      "hushed",
+      "muted",
+      "quiet"
+     ]
+    },
+    {
+     "text": "It's another name for a bucket, and it sounds just like a word for having little color",
+     "answer": "What is a pail?",
+     "wrong": [
+      "a tub",
+      "a jug",
+      "a vat"
+     ]
+    },
+    {
+     "text": "Mix up the letters of \"dormitory\" to get these two words for a messy one",
+     "answer": "What is a dirty room?",
+     "wrong": [
+      "a dusty floor",
+      "an untidy bed",
+      "a muddy door"
+     ]
+    },
+    {
+     "text": "Mix up the letters of \"astronomer\" to get these two words for someone gazing at the night sky",
+     "answer": "What is a moon starer?",
+     "wrong": [
+      "a star gazer",
+      "a sky watcher",
+      "a comet hunter"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Double Booked",
+   "clues": [
+    {
+     "text": "A kingdom in the Middle East, and a basketball legend named Michael",
+     "answer": "What is Jordan?",
+     "wrong": [
+      "Oman",
+      "James",
+      "Bahrain"
+     ]
+    },
+    {
+     "text": "The planet closest to the Sun, and the lead singer of Queen",
+     "answer": "What is Mercury?",
+     "wrong": [
+      "Venus",
+      "Mars",
+      "Saturn"
+     ]
+    },
+    {
+     "text": "The capital of Nebraska, a brand of luxury cars and the 16th U.S. president",
+     "answer": "What is Lincoln?",
+     "wrong": [
+      "Jefferson",
+      "Cadillac",
+      "Jackson"
+     ]
+    },
+    {
+     "text": "The capital of Arizona, a bird that rises from its ashes and \"Joker\" star Joaquin",
+     "answer": "What is Phoenix?",
+     "wrong": [
+      "Tucson",
+      "Griffin",
+      "Falcon"
+     ]
+    },
+    {
+     "text": "The capital of Bermuda, a Formula 1 champion named Lewis and a Broadway smash",
+     "answer": "What is Hamilton?",
+     "wrong": [
+      "Nassau",
+      "Kingston",
+      "Verstappen"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hold the Front Page",
+   "clues": [
+    {
+     "text": "On December 31, 2026, the U.S. said it would raise tariffs on cars from this neighbor, led by Mark Carney, to 35%",
+     "answer": "What is Canada?",
+     "wrong": [
+      "Mexico",
+      "Japan",
+      "Germany"
+     ]
+    },
+    {
+     "text": "A U.S. law signed on December 30, 2026, bans the sale of cars from this country, home of the carmaker BYD",
+     "answer": "What is China?",
+     "wrong": [
+      "South Korea",
+      "India",
+      "Vietnam"
+     ]
+    },
+    {
+     "text": "On January 1, 2027, this school's Bulldogs beat BYU 31-15 in the Peach Bowl to reach the playoff semifinals",
+     "answer": "What is Georgia?",
+     "wrong": [
+      "Mississippi State",
+      "Yale",
+      "Gonzaga"
+     ],
+     "accept": [
+      "University of Georgia",
+      "UGA"
+     ]
+    },
+    {
+     "text": "On January 1, 2027, its minimum wage rose to $17.73 an hour, the highest of any U.S. state",
+     "answer": "What is Washington?",
+     "wrong": [
+      "California",
+      "New York",
+      "Connecticut"
+     ],
+     "accept": [
+      "Washington State"
+     ]
+    },
+    {
+     "text": "In December 2026 this NATO country said its Russian S-400 missile systems were gone, as it hopes to buy U.S. F-35 jets",
+     "answer": "What is Turkey?",
+     "wrong": [
+      "Greece",
+      "Hungary",
+      "Poland"
+     ],
+     "accept": [
+      "Türkiye",
+      "Turkiye"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cartoons Before Breakfast",
+   "clues": [
+    {
+     "text": "He's yellow, he's 8 feet 2 inches tall and he lives on Sesame Street",
+     "answer": "Who is Big Bird?",
+     "wrong": [
+      "Grover",
+      "Elmo",
+      "Oscar the Grouch"
+     ]
+    },
+    {
+     "text": "This Australian show follows a young blue heeler, her sister Bingo and their very playful parents",
+     "answer": "What is \"Bluey\"?",
+     "wrong": [
+      "\"Peppa Pig\"",
+      "\"Clifford the Big Red Dog\"",
+      "\"Arthur\""
+     ]
+    },
+    {
+     "text": "Chase, Marshall and Skye are on a roll in Adventure Bay on this show",
+     "answer": "What is \"PAW Patrol\"?",
+     "wrong": [
+      "\"Octonauts\"",
+      "\"Puppy Dog Pals\"",
+      "\"Thomas & Friends\""
+     ]
+    },
+    {
+     "text": "His mother knitted many of the cardigans he wore to welcome viewers to the neighborhood",
+     "answer": "Who is Mister Rogers?",
+     "wrong": [
+      "Bill Nye",
+      "LeVar Burton",
+      "Captain Kangaroo"
+     ],
+     "accept": [
+      "Fred Rogers",
+      "Mr. Rogers",
+      "Rogers"
+     ]
+    },
+    {
+     "text": "Of the four Teletubbies, she's the yellow one",
+     "answer": "Who is Laa-Laa?",
+     "wrong": [
+      "Po",
+      "Dipsy",
+      "Tinky Winky"
+     ],
+     "accept": [
+      "Laa Laa",
+      "Lala"
+     ]
+    }
+   ]
+  }
+ ],
+ "doubles": [
+  "0-3"
+ ],
+ "final": {
+  "title": "South America",
+  "clues": [
+   {
+    "text": "Catherine Pollard, the first woman to lead the United Nations, is from this country, the only one in South America whose official language is English",
+    "answer": "What is Guyana?",
+    "wrong": [],
+    "reject": [
+     "Guinea",
+     "French Guiana",
+     "Ghana"
+    ]
+   }
+  ]
+ }
+}
