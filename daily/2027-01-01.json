@@ -1,0 +1,367 @@
+{
+ "board": [
+  {
+   "title": "Some Like It Cold",
+   "clues": [
+    {
+     "text": "On the Fahrenheit scale, pure water freezes at this temperature at sea level",
+     "answer": "What is 32 degrees?",
+     "wrong": [
+      "0 degrees",
+      "12 degrees",
+      "100 degrees"
+     ],
+     "accept": [
+      "32",
+      "32 degrees Fahrenheit",
+      "thirty-two"
+     ]
+    },
+    {
+     "text": "The largest of all living penguins, it breeds during the Antarctic winter",
+     "answer": "What is the emperor penguin?",
+     "wrong": [
+      "the king penguin",
+      "the chinstrap penguin",
+      "the macaroni penguin"
+     ],
+     "accept": [
+      "emperor"
+     ]
+    },
+    {
+     "text": "An arctic ground squirrel's body temperature can dip below freezing during this long winter dormancy",
+     "answer": "What is hibernation?",
+     "wrong": [
+      "migration",
+      "metamorphosis",
+      "molting"
+     ],
+     "accept": [
+      "hibernating"
+     ]
+    },
+    {
+     "text": "It's the two-word name for the lowest possible temperature, minus 273.15 degrees Celsius",
+     "answer": "What is absolute zero?",
+     "wrong": [
+      "triple point",
+      "dew point",
+      "flash point"
+     ],
+     "accept": [
+      "zero kelvin",
+      "0 kelvin"
+     ]
+    },
+    {
+     "text": "MRI magnets are kept cold by the liquid form of this element, which has the lowest boiling point of them all",
+     "answer": "What is helium?",
+     "wrong": [
+      "nitrogen",
+      "hydrogen",
+      "neon"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Main Character Energy",
+   "clues": [
+    {
+     "text": "Robert Downey Jr. returned to Marvel movies in December 2026, this time as this masked villain",
+     "answer": "Who is Doctor Doom?",
+     "wrong": [
+      "Thanos",
+      "Loki",
+      "Ultron"
+     ],
+     "accept": [
+      "Victor von Doom",
+      "Doom"
+     ]
+    },
+    {
+     "text": "Taylor Swift and Travis Kelce celebrated their wedding in July 2026 at this famous New York City arena",
+     "answer": "What is Madison Square Garden?",
+     "wrong": [
+      "Barclays Center",
+      "UBS Arena",
+      "Arthur Ashe Stadium"
+     ],
+     "accept": [
+      "MSG",
+      "the Garden"
+     ]
+    },
+    {
+     "text": "The 2026 film \"The Odyssey\" was directed by this man, who won an Oscar for \"Oppenheimer\"",
+     "answer": "Who is Christopher Nolan?",
+     "wrong": [
+      "Ridley Scott",
+      "Denis Villeneuve",
+      "James Cameron"
+     ]
+    },
+    {
+     "text": "In 2026 he won the Album of the Year Grammy with the first Spanish-language album ever to take the prize",
+     "answer": "Who is Bad Bunny?",
+     "wrong": [
+      "J Balvin",
+      "Maluma",
+      "Daddy Yankee"
+     ],
+     "accept": [
+      "Benito Antonio Martínez Ocasio",
+      "Benito"
+     ]
+    },
+    {
+     "text": "Connor Storrie and Hudson Williams shot to fame as rivals in this pro sport on TV's \"Heated Rivalry\"",
+     "answer": "What is hockey?",
+     "wrong": [
+      "tennis",
+      "soccer",
+      "baseball"
+     ],
+     "accept": [
+      "ice hockey"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "New Year, New Rhymes",
+   "clues": [
+    {
+     "text": "An overweight feline",
+     "answer": "What is a fat cat?",
+     "wrong": [
+      "a big pig",
+      "a round hound",
+      "a wide bride"
+     ]
+    },
+    {
+     "text": "A swimming spot that isn't heated",
+     "answer": "What is a cool pool?",
+     "wrong": [
+      "a chill hill",
+      "a bold cold",
+      "a nice ice"
+     ]
+    },
+    {
+     "text": "A counterfeit serpent",
+     "answer": "What is a fake snake?",
+     "wrong": [
+      "a sham lamb",
+      "a phony pony",
+      "a toad code"
+     ]
+    },
+    {
+     "text": "A thief who only steals novels",
+     "answer": "What is a book crook?",
+     "wrong": [
+      "a tome gnome",
+      "a prose pro",
+      "a page sage"
+     ]
+    },
+    {
+     "text": "An award you never saw coming",
+     "answer": "What is a surprise prize?",
+     "wrong": [
+      "a sudden pudding",
+      "a shock clock",
+      "a cup hiccup"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Drop Everything!",
+   "clues": [
+    {
+     "text": "All five answers can be \"dropped\". A glittering one comes down in Times Square every New Year's Eve",
+     "answer": "What is a ball?",
+     "wrong": [
+      "a curtain",
+      "a flag",
+      "a star"
+     ],
+     "accept": [
+      "the New Year's Eve ball",
+      "crystal ball"
+     ]
+    },
+    {
+     "text": "All five answers can be \"dropped\". It's a ship's heavy metal holder, or a TV newscaster",
+     "answer": "What is an anchor?",
+     "wrong": [
+      "a mast",
+      "a rudder",
+      "a host"
+     ],
+     "accept": [
+      "anchorman"
+     ]
+    },
+    {
+     "text": "All five answers can be \"dropped\". A stuck crossword solver might ask for this small clue",
+     "answer": "What is a hint?",
+     "wrong": [
+      "a letter",
+      "a square",
+      "a pencil"
+     ]
+    },
+    {
+     "text": "All five answers can be \"dropped\". A song's tempo is measured in these per minute",
+     "answer": "What is beats?",
+     "wrong": [
+      "bars",
+      "notes",
+      "chords"
+     ],
+     "accept": [
+      "the beat",
+      "beat"
+     ]
+    },
+    {
+     "text": "All five answers can be \"dropped\". President Obama let go of one after saying \"Obama out\" in 2016",
+     "answer": "What is a microphone?",
+     "wrong": [
+      "a gavel",
+      "a pen",
+      "a podium"
+     ],
+     "accept": [
+      "mic",
+      "mike"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fresh Off the Wire",
+   "clues": [
+    {
+     "text": "For the first time ever, weather postponed the Rose Parade, a New Year's tradition in this California city",
+     "answer": "What is Pasadena?",
+     "wrong": [
+      "Anaheim",
+      "Santa Monica",
+      "San Diego"
+     ]
+    },
+    {
+     "text": "The U.S. launched airstrikes on Havana, this country's capital, on December 28, 2026",
+     "answer": "What is Cuba?",
+     "wrong": [
+      "Venezuela",
+      "Nicaragua",
+      "Panama"
+     ]
+    },
+    {
+     "text": "In his farewell New Year's Eve address, this French president said \"history will judge\" his 10 years in power",
+     "answer": "Who is Emmanuel Macron?",
+     "wrong": [
+      "François Hollande",
+      "Nicolas Sarkozy",
+      "Jacques Chirac"
+     ]
+    },
+    {
+     "text": "Jocelyn Benson was sworn in on January 1, 2027, as this state's 50th governor",
+     "answer": "What is Michigan?",
+     "wrong": [
+      "Wisconsin",
+      "Minnesota",
+      "Ohio"
+     ]
+    },
+    {
+     "text": "Clint Eastwood, who died in December 2026 at 96, won his first two Oscars for this 1992 Western",
+     "answer": "What is Unforgiven?",
+     "wrong": [
+      "Pale Rider",
+      "Dances with Wolves",
+      "Tombstone"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Press Start",
+   "clues": [
+    {
+     "text": "Falling blocks must be fitted into solid rows in this puzzle game born in the Soviet Union",
+     "answer": "What is Tetris?",
+     "wrong": [
+      "Dr. Mario",
+      "Candy Crush",
+      "Columns"
+     ]
+    },
+    {
+     "text": "2026's Game of the Year, \"Grand Theft Auto VI\", is set in Leonida, a made-up version of this state",
+     "answer": "What is Florida?",
+     "wrong": [
+      "California",
+      "Texas",
+      "Louisiana"
+     ]
+    },
+    {
+     "text": "Blinky, Pinky and Inky join this orange ghost in chasing Pac-Man",
+     "answer": "Who is Clyde?",
+     "wrong": [
+      "Sue",
+      "Toadie",
+      "Boo"
+     ]
+    },
+    {
+     "text": "A 1998 \"Legend of Zelda\" game is named for this small wind instrument \"of Time\"",
+     "answer": "What is an ocarina?",
+     "wrong": [
+      "a harmonica",
+      "a recorder",
+      "a panpipe"
+     ]
+    },
+    {
+     "text": "The famous Konami cheat code starts by pressing this direction twice",
+     "answer": "What is up?",
+     "wrong": [
+      "down",
+      "left",
+      "right"
+     ]
+    }
+   ]
+  }
+ ],
+ "doubles": [
+  "4-3"
+ ],
+ "final": {
+  "title": "Ships in History",
+  "clues": [
+   {
+    "text": "The explosion of this U.S. battleship in Havana Harbor on February 15, 1898, became a rallying cry for war with Spain",
+    "answer": "What is the USS Maine?",
+    "wrong": [],
+    "accept": [
+     "Maine",
+     "the Maine",
+     "battleship Maine"
+    ]
+   }
+  ]
+ }
+}
