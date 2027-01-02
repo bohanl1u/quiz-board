@@ -1,0 +1,363 @@
+{
+ "board": [
+  {
+   "title": "Before the Ball Dropped",
+   "clues": [
+    {
+     "text": "This \"unsinkable\" ship hit an iceberg on its first voyage in April 1912",
+     "answer": "What is the Titanic?",
+     "wrong": [
+      "the Lusitania",
+      "the Bismarck",
+      "the Mayflower"
+     ],
+     "accept": [
+      "RMS Titanic"
+     ]
+    },
+    {
+     "text": "In November 1989, crowds began tearing down the wall that had split this city for 28 years",
+     "answer": "What is Berlin?",
+     "wrong": [
+      "Vienna",
+      "Warsaw",
+      "Prague"
+     ]
+    },
+    {
+     "text": "On December 31, 1879, he showed off his new light bulb to the public in Menlo Park, New Jersey",
+     "answer": "Who is Thomas Edison?",
+     "wrong": [
+      "Nikola Tesla",
+      "Alexander Graham Bell",
+      "Benjamin Franklin"
+     ],
+     "accept": [
+      "Edison"
+     ]
+    },
+    {
+     "text": "England's King John agreed to this famous document at Runnymede in 1215",
+     "answer": "What is the Magna Carta?",
+     "wrong": [
+      "the Domesday Book",
+      "the Bill of Rights",
+      "the Mayflower Compact"
+     ],
+     "accept": [
+      "Magna Carta"
+     ]
+    },
+    {
+     "text": "At noon on December 31, 1999, the U.S. handed over control of this shortcut between two oceans",
+     "answer": "What is the Panama Canal?",
+     "wrong": [
+      "the Suez Canal",
+      "the Erie Canal",
+      "the Strait of Magellan"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Midnight Snacks",
+   "clues": [
+    {
+     "text": "Mash up some avocados with lime and salt, and you've got this party dip",
+     "answer": "What is guacamole?",
+     "wrong": [
+      "hummus",
+      "salsa",
+      "tzatziki"
+     ],
+     "accept": [
+      "guac"
+     ]
+    },
+    {
+     "text": "For luck, people in Spain eat 12 of these at midnight on New Year's Eve, one for each chime of the clock",
+     "answer": "What are grapes?",
+     "wrong": [
+      "olives",
+      "almonds",
+      "cherries"
+     ]
+    },
+    {
+     "text": "In the European Union, sparkling wine can only have this name if it comes from one region of France",
+     "answer": "What is champagne?",
+     "wrong": [
+      "prosecco",
+      "cava",
+      "burgundy"
+     ]
+    },
+    {
+     "text": "Layers of coffee-soaked ladyfingers and mascarpone make up this Italian dessert",
+     "answer": "What is tiramisu?",
+     "wrong": [
+      "panna cotta",
+      "cannoli",
+      "gelato"
+     ]
+    },
+    {
+     "text": "In the American South, this dish of black-eyed peas and rice is said to bring luck on New Year's Day",
+     "answer": "What is Hoppin' John?",
+     "wrong": [
+      "jambalaya",
+      "succotash",
+      "gumbo"
+     ],
+     "accept": [
+      "Hopping John"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Two for the Price of One",
+   "clues": [
+    {
+     "text": "New York's New Year's Eve party spot meets a do-si-do kind of hoedown",
+     "answer": "What is a Times Square dance?",
+     "wrong": [
+      "a Union Square dance",
+      "a Times Square deal",
+      "a Times Square root"
+     ]
+    },
+    {
+     "text": "A frozen treat in a cone meets the classic spread for a bagel",
+     "answer": "What is ice cream cheese?",
+     "wrong": [
+      "ice cream soda",
+      "ice cream puff",
+      "whipped cream cheese"
+     ]
+    },
+    {
+     "text": "A feathery sleepover battle meets a Brad Pitt film you don't talk about",
+     "answer": "What is a pillow fight club?",
+     "wrong": [
+      "a pillow fight song",
+      "a food fight club",
+      "a snowball fight club"
+     ]
+    },
+    {
+     "text": "A music magazine founded in 1967 meets the time before the Bronze Age",
+     "answer": "What is Rolling Stone Age?",
+     "wrong": [
+      "Rolling Stone wall",
+      "Rolling Stone fruit",
+      "Billboard Ice Age"
+     ]
+    },
+    {
+     "text": "Colorful board game cash meets the crime of hiding where dirty profits came from",
+     "answer": "What is Monopoly money laundering?",
+     "wrong": [
+      "Monopoly money market",
+      "Monopoly money tree",
+      "Monopoly money order"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Loose Ends",
+   "clues": [
+    {
+     "text": "A leap year has this many days",
+     "answer": "What is 366?",
+     "wrong": [
+      "364",
+      "365",
+      "367"
+     ],
+     "accept": [
+      "366 days",
+      "three hundred sixty-six"
+     ]
+    },
+    {
+     "text": "It's the Scottish song that people sing, or mumble, when the clock strikes midnight",
+     "answer": "What is \"Auld Lang Syne\"?",
+     "wrong": [
+      "\"Scotland the Brave\"",
+      "\"Danny Boy\"",
+      "\"Loch Lomond\""
+     ]
+    },
+    {
+     "text": "They're the only mammals that can truly fly",
+     "answer": "What are bats?",
+     "wrong": [
+      "flying squirrels",
+      "sugar gliders",
+      "colugos"
+     ],
+     "accept": [
+      "bat"
+     ]
+    },
+    {
+     "text": "Au is the chemical symbol for this metal",
+     "answer": "What is gold?",
+     "wrong": [
+      "silver",
+      "aluminum",
+      "copper"
+     ]
+    },
+    {
+     "text": "It's the only letter that isn't in the name of any U.S. state",
+     "answer": "What is Q?",
+     "wrong": [
+      "X",
+      "Z",
+      "J"
+     ],
+     "accept": [
+      "the letter Q"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "That Was the Year That Was",
+   "clues": [
+    {
+     "text": "In April 2026, NASA's Artemis II took four astronauts on a trip around this",
+     "answer": "What is the Moon?",
+     "wrong": [
+      "Mars",
+      "Venus",
+      "the Sun"
+     ],
+     "accept": [
+      "moon"
+     ]
+    },
+    {
+     "text": "This superhero had a \"Brand New Day\" in theaters in 2026, and the year's biggest movie worldwide",
+     "answer": "Who is Spider-Man?",
+     "wrong": [
+      "Superman",
+      "Batman",
+      "Iron Man"
+     ],
+     "accept": [
+      "Spiderman",
+      "Peter Parker"
+     ]
+    },
+    {
+     "text": "In February 2026 this team won Super Bowl LX, beating the New England Patriots",
+     "answer": "Who are the Seattle Seahawks?",
+     "wrong": [
+      "the Los Angeles Rams",
+      "the Denver Broncos",
+      "the Philadelphia Eagles"
+     ],
+     "accept": [
+      "Seahawks",
+      "Seattle"
+     ]
+    },
+    {
+     "text": "Spotify's top song of 2026 is by Djo, the stage name of Joe Keery, an actor on this Netflix series",
+     "answer": "What is \"Stranger Things\"?",
+     "wrong": [
+      "\"Wednesday\"",
+      "\"Bridgerton\"",
+      "\"Squid Game\""
+     ]
+    },
+    {
+     "text": "Merriam-Webster's 2026 word of the year, it can mean the power to act for yourself or a place for travel bookings",
+     "answer": "What is agency?",
+     "wrong": [
+      "office",
+      "autonomy",
+      "bureau"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Party Like It's 1999",
+   "clues": [
+    {
+     "text": "AOL users loved to hear the computer say \"You've got\" this",
+     "answer": "What is mail?",
+     "wrong": [
+      "friends",
+      "game",
+      "music"
+     ],
+     "accept": [
+      "You've got mail"
+     ]
+    },
+    {
+     "text": "People feared computers would crash at midnight on December 31, 1999, because of this three-character bug",
+     "answer": "What is Y2K?",
+     "wrong": [
+      "DOS",
+      "ME2",
+      "HAL"
+     ],
+     "accept": [
+      "Y2K bug",
+      "the millennium bug"
+     ]
+    },
+    {
+     "text": "This big-eyed, furry toy from 1998 chattered in its own language until it \"learned\" English",
+     "answer": "What is a Furby?",
+     "wrong": [
+      "a Beanie Baby",
+      "a Teddy Ruxpin",
+      "a Troll"
+     ]
+    },
+    {
+     "text": "Feed it, clean up after it and keep it alive: this egg-shaped digital pet came from Japan",
+     "answer": "What is a Tamagotchi?",
+     "wrong": [
+      "a Neopet",
+      "a Digimon",
+      "a Pokémon"
+     ]
+    },
+    {
+     "text": "Shawn Fanning was a college student when this song-sharing service took off in 1999",
+     "answer": "What is Napster?",
+     "wrong": [
+      "LimeWire",
+      "Kazaa",
+      "iTunes"
+     ]
+    }
+   ]
+  }
+ ],
+ "doubles": [
+  "2-3"
+ ],
+ "final": {
+  "title": "First in Line",
+  "clues": [
+   {
+    "text": "Its Line Islands, in the middle of the Pacific, are the first place where people ring in each new year",
+    "answer": "What is Kiribati?",
+    "wrong": [],
+    "accept": [
+     "Republic of Kiribati"
+    ]
+   }
+  ]
+ }
+}
